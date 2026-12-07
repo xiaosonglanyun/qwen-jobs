@@ -1,0 +1,15 @@
+fbfffbdd7cc147739e1f5062acbed29a2667784bcc84cdd680844740577d88ab  ./bundle/chestnut-pi-allocation-trace.py
+b326dca306e790c31ad80b4533a5fa248abbc5a40e220a3fadc9c553f8dfadb9  ./bundle/chestnut-pi-batch-trace.py
+bee6f9f7cbb1f1e4c07b8f819f4e59522d8779206cc4d23bd9a8b4575d99c2b4  ./bundle/chestnut-pi-board-watch.py
+10792991237e19ea1e900f4eb2ad1b655631666c9d5a7ba941deaa657a595c33  ./bundle/chestnut-pi-math-pilot.py
+78a49bdcfeaa996e116b7be6583abca440cf89b6c9c45e9bb4a5537f7faeeea6  ./bundle/chestnut-pi-resident-model.py
+42d74dd551ff8d55aae8febfdf2845c88acd667e46e870935e37c490fab555a4  ./bundle/chestnut-pi-resident-model.py.before-context-budget
+fbae43a97a4e1521f7de52ef09750de56fc1b9a3580af75a668428dad34e1d30  ./bundle/chestnut-pi-resident.py
+d0240f1b62bbaafbb2b69d0280a18b50b615c49584f6c3ea18a0465b4aac47f4  ./bundle/chestnut-pi-resident.py.before-context-budget
+32ef77cc754fd7a2060beaf0d518c8fcea736d251c5a7b15d26a436205d76162  ./bundle/chestnut-pi-sampling-buffers.py
+f906c25e6956433e6592a655c211bb2b35d2d1f917fc70730d08a1738ab9b3d7  ./bundle/chestnut-pi-token-check.py
+41fccdfbd1f62fae73101d285aec03d1e6e64094fb00a7055fa06ec1e98b7511  ./bundle/chestnut-pi-vector-check.py
+8c1b20a40b2d09d5557e25656dcf42dad3a3f0b80c0746b2d998cde0067bf3ce  ./bundle/chestnut-pi-wait-trace.py
+c152213132e804b740dedaab6a4bd10ae551e528417e4b8b340582de5206413f  ./qwen-hip
+5bc6b9369bb2f19130656eb95fc01d26b5bdb4d93b94d9f33f4f1ec81a1af109  ./serve-hip.sh
+f1098f86212d4e4bca43166374757c50cb60be225138d72d43adf5bf3205b68e  ./synthetic-review/review.py

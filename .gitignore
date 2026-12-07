@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+resident/
+generated-kernels/
+runs/
+*.gguf
+*.sqlite*
+.env
+
+runtime-lock.json
+qwen-assets/
+models/

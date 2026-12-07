@@ -1,0 +1,6 @@
+Lemma A. If f: X -> Y and g: Y -> Z are injective, then g after f is injective.
+Proof. If g(f(x)) = g(f(x')), injectivity of g gives f(x)=f(x').
+Injectivity of f then gives x=x'.
+
+Proposition B. For any set X, the composition of two bijections X -> X is injective.
+Proof. Each bijection is injective, so apply Lemma A.

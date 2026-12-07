@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+d=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if [ "${1:-}" = serve ]; then echo "Use serve-hip.sh for the containerized worker." >&2; exit 2; fi
+exec python3 "$d/bundle/chestnut-pi-resident.py" "$@"
